@@ -1,0 +1,16 @@
+job_id,job_title,skills,experience_required,education_required,location,salary,description
+J001,Data Analyst,"Python, SQL, Excel, Power BI",0,Bachelor,Delhi,500000,Analyze business data using Python and SQL and build Excel and Power BI dashboards for stakeholders.
+J002,Junior Data Analyst,"SQL, Excel, Statistics",0,Bachelor,Remote,400000,Entry level analyst role writing SQL queries and maintaining Excel reports with basic statistics.
+J003,Data Scientist,"Python, Machine Learning, Statistics, Pandas, SQL",2,Master,Bangalore,1200000,Build predictive models with Python pandas and scikit-learn and communicate statistical findings.
+J004,Machine Learning Engineer,"Python, Machine Learning, TensorFlow, Git, Docker",3,Bachelor,Hyderabad,1500000,Train and deploy machine learning models with TensorFlow and ship them using Docker and Git.
+J005,Backend Developer,"Python, FastAPI, SQL, PostgreSQL, Git",1,Bachelor,Delhi,800000,Design REST APIs in Python with FastAPI backed by PostgreSQL databases and version control with Git.
+J006,Frontend Developer,"JavaScript, React, HTML, CSS, TypeScript",1,Bachelor,Pune,700000,Build responsive web interfaces with React TypeScript HTML and CSS for customer facing products.
+J007,Full Stack Developer,"JavaScript, React, Node.js, MongoDB, Git",2,Bachelor,Mumbai,1000000,Develop end to end web applications using React on the frontend and Node.js with MongoDB on the backend.
+J008,Cloud Engineer,"AWS, Linux, Terraform, Docker, Python",2,Bachelor,Remote,1300000,Provision and maintain AWS cloud infrastructure with Terraform Docker and Linux automation scripts.
+J009,DevOps Engineer,"Linux, Docker, Kubernetes, CI/CD, AWS",3,Bachelor,Bangalore,1400000,Own CI/CD pipelines and container orchestration on Kubernetes for services running on AWS.
+J010,Cybersecurity Analyst,"Networking, Linux, SIEM, Python, Cryptography",2,Bachelor,Delhi,900000,Monitor SIEM alerts investigate network incidents and automate security checks with Python.
+J011,Software Engineer,"Java, Data Structures, Algorithms, SQL, Git",1,Bachelor,Noida,900000,Write maintainable Java services applying data structures algorithms and SQL with Git workflows.
+J012,Junior Software Engineer,"Python, Data Structures, Git, SQL",0,Bachelor,Delhi,600000,Graduate engineering role writing Python services with SQL storage and Git based collaboration.
+J013,Business Intelligence Analyst,"SQL, Power BI, Excel, Data Modeling",1,Bachelor,Chennai,750000,Model warehouse data with SQL and publish Power BI dashboards and Excel reports for business teams.
+J014,NLP Engineer,"Python, Natural Language Processing, Machine Learning, PyTorch",3,Master,Remote,1600000,Build natural language processing pipelines and train transformer models with PyTorch in Python.
+J015,Database Administrator,"SQL, PostgreSQL, Linux, Backup and Recovery",4,Bachelor,Kolkata,1100000,Administer PostgreSQL clusters on Linux including tuning backup and recovery procedures.
